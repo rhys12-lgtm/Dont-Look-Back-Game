@@ -21,8 +21,6 @@ Establish and hold a fortified position against 40 waves of enemies and bosses.
 ### Cozy Quarters
 A safe zone below the base to rest, interact, and recover HP during the siege.
 
-![Cozy Quarters](Screenshot%202026-12-06%20161903.png)
-
 ## Gameplay Controls
 * **Movement:** `W`, `A`, `S`, `D`
 * **Flashlight:** `Space` (Toggle) or `Mouse Button 1` (Hold)
