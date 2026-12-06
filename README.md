@@ -1,4 +1,4 @@
-(PLAYABLE ON BROWSER ! Click index.html on the repository )
+**[PLAYABLE ON BROWSER!](https://rhys12-lgtm.github.io/Game1-Dont-look-back/) 
 
 # Game 1: Don't Look Back
 
