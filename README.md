@@ -1,3 +1,5 @@
+(PLAYABLE ON BROWSER ! Click index.html on the repository )
+
 # Game 1: Don't Look Back
 
 A two-stage atmospheric horror game combining stealth navigation with base-defense strategy. Players must escape the maze, defend the base, and survive the relentless horde.
@@ -11,8 +13,6 @@ Navigate a dark, procedurally generated labyrinth. Use the limited-battery flash
 
 ### Level 2: Base Defense
 Establish and hold a fortified position against 40 waves of enemies and bosses.
-
-![Base Defense Gameplay](Screenshot%202026-12-06%20171500.jpg)
 
 * **Repair:** Mending damaged barricades is essential for survival.
 * **Recruit:** Hire archers and guards to assist in the defense.
