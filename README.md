@@ -4,44 +4,31 @@ A two-stage atmospheric horror game combining stealth navigation with base-defen
 
 ## Game Structure
 
-The game consists of two distinct levels:
-
 ### Level 1: The Maze
-
 Navigate a dark, procedurally generated labyrinth. Use the limited-battery flashlight to manage visibility and monitor enemy proximity.
-
--   **Objective:** Find the exit to proceed.
--   **Hazard:** Enemies relentlessly pursue the player.
+* **Objective:** Find the exit to proceed.
+* **Hazard:** Enemies relentlessly pursue the player.
 
 ### Level 2: Base Defense
+Establish and hold a fortified position against 40 waves of enemies and bosses.
 
-Establish and hold a fortified position against continuous waves of enemies.
+![Base Defense Gameplay](base_defense.jpg)
 
--   **Objective:** Survive for 200 seconds.
--   **Mechanics:**
-    -   **Repair:** Mending damaged barricades is essential for survival.
-    -   **Recruit:** Access the armory to hire additional units, including archers and guards, to assist in the defense.
-    -   **Shop:** Purchase weapons, ammo, and armor using in-game currency acquired by defeating attackers.
+* **Repair:** Mending damaged barricades is essential for survival.
+* **Recruit:** Hire archers and guards to assist in the defense.
+* **Shop:** Purchase weapons, upgrades, and ammo using coins earned from defeating attackers.
+
+### Cozy Quarters
+A safe zone below the base to rest, interact, and recover HP during the siege.
+
+![Cozy Quarters](cozy_quarters.png)
 
 ## Gameplay Controls
-
--   **Movement:** `W`, `A`, `S`, `D`
--   **Flashlight:** `Space` (Toggle) or `Mouse Button 1` (Hold)
--   **Aim:** `Mouse`
--   **Interact:** `F` (Used for barricade repairs and purchasing units).
--   **Heal:** `K` (In Cozy Quarters)
--   **Hug:** `H` (In Cozy Quarters)
--   **Equip:** Number Keys (`1` to `4`) to select weapons.
--   **Shop:** `B`
--   **Restart:** `R` (Only available when the game is over).
-
----
-### Technical Stack
-
--   Engine: Godot (GDScript)
--   Language: GDScript
-
----
-### Credits
-
-Developed by rhys12. This project was completed for the Game Jam 2024.
+* **Movement:** `W`, `A`, `S`, `D`
+* **Flashlight:** `Space` (Toggle) or `Mouse Button 1` (Hold)
+* **Aim:** `Mouse`
+* **Interact / Slash:** `Space` or `F`
+* **Heal / Hug:** `K` / `H` (In Cozy Quarters)
+* **Equip:** Number Keys (`1` to `4`) to select weapons
+* **Shop:** `B`
+* **Restart:** `R` (On Game Over)
