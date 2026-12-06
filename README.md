@@ -1,4 +1,4 @@
-**[PLAYABLE ON BROWSER!](https://dontlookback-game.netlify.app)**
+**[PLAYABLE ON BROWSER!](https://dontlookback-game.netlify.app)** << click here to play now! Not supported on mobile cuz idk how:)
 
 # Game 1: Don't Look Back
 
