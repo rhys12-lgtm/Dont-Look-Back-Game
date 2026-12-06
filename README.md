@@ -1,4 +1,4 @@
-**[PLAYABLE ON BROWSER!](https://rhys12-lgtm.github.io/Game1-Dont-look-back/) 
+**[PLAYABLE ON BROWSER!](https://dontlookback-game.netlify.app)**
 
 # Game 1: Don't Look Back
 
@@ -7,15 +7,13 @@ A two-stage atmospheric horror game combining stealth navigation with base-defen
 ## Game Structure
 
 ### Level 1: The Maze
-Navigate a dark, procedurally generated labyrinth. Use the limited-battery flashlight to manage visibility and monitor enemy proximity.
+Navigate a dark, procedurally generated labyrinth.
 * **Objective:** Find the exit to proceed.
 * **Hazard:** Enemies relentlessly pursue the player.
 
 ### Level 2: Base Defense
 Establish and hold a fortified position against 40 waves of enemies and bosses.
-
 * **Repair:** Mending damaged barricades is essential for survival.
-* **Recruit:** Hire archers and guards to assist in the defense.
 * **Shop:** Purchase weapons, upgrades, and ammo using coins earned from defeating attackers.
 
 ### Cozy Quarters
@@ -23,10 +21,5 @@ A safe zone below the base to rest, interact, and recover HP during the siege.
 
 ## Gameplay Controls
 * **Movement:** `W`, `A`, `S`, `D`
-* **Flashlight:** `Space` (Toggle) or `Mouse Button 1` (Hold)
 * **Aim:** `Mouse`
-* **Interact / Slash:** `Space` or `F`
 * **Heal / Hug:** `K` / `H` (In Cozy Quarters)
-* **Equip:** Number Keys (`1` to `4`) to select weapons
-* **Shop:** `B`
-* **Restart:** `R` (On Game Over)
