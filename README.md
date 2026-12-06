@@ -12,7 +12,7 @@ Navigate a dark, procedurally generated labyrinth. Use the limited-battery flash
 ### Level 2: Base Defense
 Establish and hold a fortified position against 40 waves of enemies and bosses.
 
-![Base Defense Gameplay](base_defense.jpg)
+![Base Defense Gameplay](Screenshot%202026-12-06%20171500.jpg)
 
 * **Repair:** Mending damaged barricades is essential for survival.
 * **Recruit:** Hire archers and guards to assist in the defense.
@@ -21,7 +21,7 @@ Establish and hold a fortified position against 40 waves of enemies and bosses.
 ### Cozy Quarters
 A safe zone below the base to rest, interact, and recover HP during the siege.
 
-![Cozy Quarters](cozy_quarters.png)
+![Cozy Quarters](Screenshot%202026-12-06%20161903.png)
 
 ## Gameplay Controls
 * **Movement:** `W`, `A`, `S`, `D`
