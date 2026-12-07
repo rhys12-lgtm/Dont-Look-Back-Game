@@ -1,5 +1,5 @@
 # 🔦 DON'T LOOK BACK
-### *Huwag Kang Lumingon*
+https://dont-look-backv2.netlify.app << click here to play now :)
 
 A top-down horror survival game that runs right in your browser. No install, no build tools.
 
