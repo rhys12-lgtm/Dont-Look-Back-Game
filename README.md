@@ -15,21 +15,6 @@ A top-down horror survival game that runs right in your browser. No install, no 
 3. Double-click **`index.html`** (Chrome or Edge recommended).
 4. Click **Start Game**. Use **Continue Game** to load your save.
 
-> If you updated the game and still see old behavior, press **Ctrl + F5** to hard refresh.
-
-**Folder structure (keep it like this):**
-```
-DontLookBack/
-├── index.html
-├── style.css
-├── README.md
-└── js/
-    ├── part1_config.js
-    ├── part2_world.js
-    ├── part3_entities.js
-    └── part4_main.js
-```
-
 ---
 
 ## 🎮 Controls
@@ -148,3 +133,4 @@ Skills re-arm when the gate is healed back above the threshold.
 ---
 
 *Stay out of the dark.*
+*Rhys (Jeofrey Alemania)*
